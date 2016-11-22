@@ -1,1 +1,0 @@
-<h2>My First page</h2>
